@@ -1,0 +1,36 @@
+# Core Data Science
+pandas
+numpy
+scikit-learn
+scipy
+
+# Machine Learning
+xgboost
+lightgbm
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Dashboard
+streamlit
+streamlit-aggrid
+
+# API
+fastapi
+uvicorn
+pydantic
+
+# Utilities
+python-dotenv
+joblib
+requests
+
+# Azure (optional - for deployment)
+azure-ai-ml
+azureml-core
+
+# Testing
+pytest
+pytest-cov

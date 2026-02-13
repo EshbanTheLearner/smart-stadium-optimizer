@@ -1,0 +1,25 @@
+# Data
+data/
+
+# Models
+models/
+
+# Virtual environment
+venv/
+.venv/
+env/
+dev/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+nul
